@@ -1,0 +1,2 @@
+# IRTM---PDF-Information-Retrieval-System-with-Keyword-Highlighting-
+This project aims to develop a PDF Information Retrieval System with Keyword Highlighting using Information Retrieval and Text Mining (IRTM) techniques. The system allows users to search for a keyword inside PDF files and retrieves the exact locations where the word appears, along with page number, line number, and occurrence count.
